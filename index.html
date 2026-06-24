@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>NSS Date Wise Attendance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>NSS Attendance System (Date Wise)</h1>
+
+<!-- ADD STUDENT -->
+<section>
+    <h2>Step 1: Add Students</h2>
+
+    <input type="text" id="studentName" placeholder="Student Name">
+    <button onclick="addStudent()">Add</button>
+
+    <h3>Student List</h3>
+    <ul id="studentList"></ul>
+</section>
+
+<hr>
+
+<!-- DATE -->
+<section>
+    <h2>Step 2: Select Date</h2>
+    <input type="date" id="attDate">
+</section>
+
+<hr>
+
+<!-- ATTENDANCE -->
+<section>
+    <h2>Step 3: Take Attendance</h2>
+    <div id="attendanceBox"></div>
+
+    <button onclick="saveAttendance()">Save Attendance</button>
+</section>
+
+<hr>
+
+<!-- REPORT -->
+<section>
+    <h2>Step 4: Report</h2>
+    <div id="report"></div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
